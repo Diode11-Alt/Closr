@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profile - Closr</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary": "#5e5f65",
+              "error-container": "#fe8983",
+              "inverse-primary": "#4d8eff",
+              "tertiary-container": "#d3ceef",
+              "on-error-container": "#752121",
+              "tertiary-fixed-dim": "#c5c0e0",
+              "inverse-surface": "#0c0f10",
+              "surface-container-lowest": "#ffffff",
+              "surface-tint": "#005ac2",
+              "on-secondary-container": "#505157",
+              "on-primary-container": "#004eaa",
+              "surface-container-highest": "#dbe4e7",
+              "on-tertiary-container": "#47445f",
+              "on-primary-fixed": "#003c86",
+              "secondary-dim": "#515359",
+              "surface-container-high": "#e2e9ec",
+              "on-secondary-fixed-variant": "#5a5b61",
+              "error": "#9f403d",
+              "surface-container": "#eaeff1",
+              "primary-dim": "#004fab",
+              "primary-container": "#d8e2ff",
+              "on-secondary-fixed": "#3e3f45",
+              "on-secondary": "#f9f8ff",
+              "tertiary": "#5f5c78",
+              "outline": "#737c7f",
+              "primary-fixed": "#d8e2ff",
+              "on-background": "#2b3437",
+              "on-surface": "#2b3437",
+              "on-primary-fixed-variant": "#0057bd",
+              "secondary-container": "#e2e2e9",
+              "inverse-on-surface": "#9b9d9e",
+              "surface": "#f8f9fa",
+              "primary-fixed-dim": "#c3d4ff",
+              "error-dim": "#4e0309",
+              "tertiary-dim": "#53506b",
+              "surface-dim": "#d1dce0",
+              "surface-variant": "#dbe4e7",
+              "surface-bright": "#f8f9fa",
+              "on-surface-variant": "#586064",
+              "primary": "#005ac2",
+              "on-tertiary-fixed": "#34314b",
+              "on-tertiary-fixed-variant": "#504e69",
+              "background": "#f8f9fa",
+              "tertiary-fixed": "#d3ceef",
+              "surface-container-low": "#f1f4f6",
+              "on-primary": "#f7f7ff",
+              "on-tertiary": "#fcf7ff",
+              "secondary-fixed-dim": "#d4d4db",
+              "secondary-fixed": "#e2e2e9",
+              "on-error": "#fff7f6",
+              "outline-variant": "#abb3b7"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .privacy-veil {
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-[#f8f9fa]/80 backdrop-blur-xl shadow-[0px_12px_32px_rgba(43,52,55,0.04)] font-['Inter'] antialiased tracking-tight">
+<div class="flex items-center justify-between px-6 h-16 w-full max-w-full mx-auto">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-black text-[#2b3437] tracking-tighter">Closr</span>
+<div class="hidden md:flex items-center gap-6">
+<nav class="flex items-center gap-6">
+<a class="text-[#586064] font-medium hover:bg-[#e2e9ec] transition-colors duration-300 px-3 py-1 rounded-lg" href="#">Home</a>
+<a class="text-[#586064] font-medium hover:bg-[#e2e9ec] transition-colors duration-300 px-3 py-1 rounded-lg" href="#">Messages</a>
+<a class="text-[#005ac2] border-b-2 border-[#005ac2] font-semibold px-3 py-1" href="#">Profile</a>
+</nav>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-[#586064] hover:bg-[#e2e9ec] rounded-full transition-colors active:scale-95">
+<span class="material-symbols-outlined">person_add</span>
+</button>
+<button class="p-2 text-[#586064] hover:bg-[#e2e9ec] rounded-full transition-colors active:scale-95">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<img alt="User profile dropdown" class="w-8 h-8 rounded-full object-cover" data-alt="Portrait of a young smiling man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyFI0zlcwhjlgKpOf8g-LVZ7M2f-ZFk3KQaAdN_GYIhsiZG459a2PXd-MmpjLJWtwKlzhtpU1ddVGDELZxnfpPQ-p1McQRsWEMgGHblcmNIpxQgVongTtD33w3Xbl__cyqHEeCpcFHeOGOO6wKOxD9a0db92N0hCEV52AC9d6NzPhtrxfQ27GwiMNAXoin5jUvkVj_194I1WWe3FP5iyYN_eOuPnI4UX9K50z7UwE01qnVc2mF5liOr_FaWgqcug-qqhQlfaTlcWo"/>
+</div>
+</div>
+</header>
+<div class="flex min-h-screen pt-16">
+<!-- Sidebar Navigation -->
+<aside class="h-screen w-64 fixed left-0 top-16 bg-[#f1f4f6] flex flex-col p-4 gap-y-2 font-['Inter'] text-sm font-medium">
+<div class="mb-6 px-2 flex items-center gap-3">
+<img alt="Primary user profile photo" class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Close up portrait of the user" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyFI0zlcwhjlgKpOf8g-LVZ7M2f-ZFk3KQaAdN_GYIhsiZG459a2PXd-MmpjLJWtwKlzhtpU1ddVGDELZxnfpPQ-p1McQRsWEMgGHblcmNIpxQgVongTtD33w3Xbl__cyqHEeCpcFHeOGOO6wKOxD9a0db92N0hCEV52AC9d6NzPhtrxfQ27GwiMNAXoin5jUvkVj_194I1WWe3FP5iyYN_eOuPnI4UX9K50z7UwE01qnVc2mF5liOr_FaWgqcug-qqhQlfaTlcWo"/>
+<div>
+<h3 class="text-[#2b3437] font-bold text-sm leading-tight">User Name</h3>
+<p class="text-[#586064] text-xs">Digital Sanctuary</p>
+</div>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-[#586064] hover:text-[#2b3437] hover:bg-[#e2e9ec] rounded-lg transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined">home</span>
+<span>Home</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#586064] hover:text-[#2b3437] hover:bg-[#e2e9ec] rounded-lg transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span>Messages</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#586064] hover:text-[#2b3437] hover:bg-[#e2e9ec] rounded-lg transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined">group</span>
+<span>Friends</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-white text-[#005ac2] rounded-lg shadow-sm transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span>Profile</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#586064] hover:text-[#2b3437] hover:bg-[#e2e9ec] rounded-lg transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<div class="mt-auto pb-8">
+<button class="w-full py-3 bg-gradient-to-br from-[#005ac2] to-[#004fab] text-on-primary rounded-xl font-semibold shadow-md active:scale-95 transition-transform flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">add</span>
+<span>New Message</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 ml-64 bg-surface min-h-screen">
+<div class="max-w-4xl mx-auto px-12 py-16">
+<!-- Profile Header Section -->
+<div class="flex flex-col items-center text-center space-y-8">
+<!-- Large Circular Profile Picture with Tonal Shadow -->
+<div class="relative group">
+<div class="absolute inset-0 bg-primary-container/20 rounded-full blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-0 group-hover:opacity-100"></div>
+<img alt="User Profile" class="relative w-48 h-48 rounded-full object-cover shadow-2xl border-4 border-surface-container-lowest" data-alt="High resolution professional headshot of user" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyFI0zlcwhjlgKpOf8g-LVZ7M2f-ZFk3KQaAdN_GYIhsiZG459a2PXd-MmpjLJWtwKlzhtpU1ddVGDELZxnfpPQ-p1McQRsWEMgGHblcmNIpxQgVongTtD33w3Xbl__cyqHEeCpcFHeOGOO6wKOxD9a0db92N0hCEV52AC9d6NzPhtrxfQ27GwiMNAXoin5jUvkVj_194I1WWe3FP5iyYN_eOuPnI4UX9K50z7UwE01qnVc2mF5liOr_FaWgqcug-qqhQlfaTlcWo"/>
+</div>
+<!-- User Identity -->
+<div class="space-y-4 max-w-lg">
+<h1 class="text-4xl font-black text-on-surface tracking-tighter">Julian Vance</h1>
+<p class="text-xl text-on-surface-variant font-medium leading-relaxed">
+                            Architect of quiet spaces. Believer in intentional digital connections and the beauty of high-quality silence.
+                        </p>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center gap-4 pt-4">
+<button class="px-8 py-3 bg-gradient-to-br from-primary to-primary-dim text-on-primary rounded-full font-semibold shadow-[0px_8px_20px_rgba(0,90,194,0.15)] hover:shadow-[0px_12px_24px_rgba(0,90,194,0.25)] transition-all active:scale-95 flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+                            Add Friend
+                        </button>
+<button class="px-8 py-3 bg-surface-container-lowest text-primary border border-outline-variant/15 rounded-full font-semibold shadow-sm hover:bg-surface-container-low transition-all active:scale-95 flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+                            Message
+                        </button>
+</div>
+</div>
+<!-- Asymmetric Bento-style Information Cards -->
+<div class="grid grid-cols-12 gap-6 mt-20">
+<!-- Bio Card -->
+<div class="col-span-12 md:col-span-7 bg-surface-container-lowest p-8 rounded-3xl shadow-[0px_12px_32px_rgba(43,52,55,0.03)] border border-outline-variant/10">
+<h4 class="text-xs font-bold uppercase tracking-[0.2em] text-on-surface-variant/60 mb-4">About Julian</h4>
+<p class="text-lg text-on-surface leading-relaxed italic">
+                            "The best conversations happen in the gaps between the noise. I'm here to build meaningful bridges in an era of digital echoes."
+                        </p>
+<div class="mt-8 flex gap-6">
+<div>
+<span class="block text-2xl font-black text-primary">1.2k</span>
+<span class="text-xs font-medium text-on-surface-variant">Connections</span>
+</div>
+<div>
+<span class="block text-2xl font-black text-primary">84</span>
+<span class="text-xs font-medium text-on-surface-variant">Inner Circle</span>
+</div>
+</div>
+</div>
+<!-- Location/Status Card -->
+<div class="col-span-12 md:col-span-5 bg-surface-container-low p-8 rounded-3xl flex flex-col justify-between">
+<div>
+<h4 class="text-xs font-bold uppercase tracking-[0.2em] text-on-surface-variant/60 mb-6">Current Location</h4>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span class="text-xl font-semibold text-on-surface">Copenhagen, DK</span>
+</div>
+</div>
+<div class="mt-8 flex items-center gap-2 text-on-surface-variant">
+<div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+<span class="text-sm font-medium">Available for a quiet chat</span>
+</div>
+</div>
+<!-- Privacy Pillar Card -->
+<div class="col-span-12 bg-surface-container-lowest p-8 rounded-3xl shadow-[0px_12px_32px_rgba(43,52,55,0.03)] border border-outline-variant/10 flex items-center justify-between">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 bg-primary-container/30 rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">verified_user</span>
+</div>
+<div>
+<h4 class="text-lg font-bold text-on-surface">Privacy-First Profile</h4>
+<p class="text-on-surface-variant">Julian has chosen to keep their timeline and media private to foster deeper 1-on-1 connections.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant/30 text-4xl">lock_open</span>
+</div>
+</div>
+<!-- Subtle Footer Placeholder -->
+<div class="mt-24 text-center">
+<p class="text-on-surface-variant/40 text-sm font-medium tracking-wide">END OF PUBLIC PROFILE</p>
+<div class="w-px h-12 bg-gradient-to-b from-outline-variant/20 to-transparent mx-auto mt-4"></div>
+</div>
+</div>
+</main>
+</div>
+<!-- Privacy Veil Overlay (Hidden by default, used for interaction logic) -->
+<div class="hidden fixed inset-0 z-[60] privacy-veil bg-surface/30 flex items-center justify-center" id="veil">
+<div class="text-center bg-surface-container-lowest p-12 rounded-3xl shadow-2xl max-w-sm">
+<span class="material-symbols-outlined text-5xl text-primary mb-4">visibility_off</span>
+<h2 class="text-2xl font-black text-on-surface mb-2">Privacy Veil Active</h2>
+<p class="text-on-surface-variant">Click anywhere to return to your sanctuary.</p>
+</div>
+</div>
+</body></html>
