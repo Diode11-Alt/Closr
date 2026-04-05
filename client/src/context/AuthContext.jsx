@@ -14,7 +14,13 @@ export function AuthProvider({ children }) {
     const savedUser = localStorage.getItem('closr_user');
     if (savedToken && savedUser) {
       setToken(savedToken);
-      setUser(JSON.parse(savedUser));
+      try {
+        // Safe parsing to prevent application crash on poisoned localStorage
+        setUser(JSON.parse(savedUser));
+      } catch (err) {
+        localStorage.removeItem('closr_token');
+        localStorage.removeItem('closr_user');
+      }
     }
     setLoading(false);
   }, []);
